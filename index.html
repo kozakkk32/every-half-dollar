@@ -2,748 +2,745 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101a2b">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
 
-<title>Every Half Dollar Matters — Support Ukraine</title>
-<meta name="description" content="A community fundraiser supporting medical expenses and essential living needs for a young couple in Ukraine. Every half dollar matters.">
+  <title>Every Half Dollar Matters — Help a Family in Ukraine</title>
 
-<style>
-:root {
-  --navy: #101a2b;
-  --navy2: #182840;
-  --card: #1c2d45;
-  --gold: #f2c36d;
-  --cream: #f7f4ed;
-  --muted: #b8c3d2;
-  --white: #ffffff;
-  --line: rgba(255,255,255,.12);
-}
+  <meta name="description" content="A private fundraiser supporting medical consultations, diagnostics and essential living needs for a family in Ukraine during the war. Every contribution matters.">
 
-* { box-sizing: border-box; }
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #131e30;
+      --surface-light: #1b2940;
+      --gold: #e8bd72;
+      --gold-light: #f5d69d;
+      --text: #f5f3ef;
+      --muted: #aab5c5;
+      --border: rgba(255,255,255,.1);
+      --green: #75d6a0;
+    }
 
-html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-body {
-  margin: 0;
-  background: var(--navy);
-  color: var(--white);
-  font-family: Inter, Arial, sans-serif;
-  line-height: 1.65;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-a { color: inherit; text-decoration: none; }
+    body {
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-.container {
-  width: min(1120px, 90%);
-  margin: auto;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-header {
-  position: relative;
-  z-index: 2;
-  background: rgba(12,21,36,.96);
-  border-bottom: 1px solid var(--line);
-}
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
 
-.nav {
-  min-height: 76px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
 
-.logo {
-  font-family: Georgia, serif;
-  font-size: 21px;
-  font-weight: bold;
-  color: var(--gold);
-}
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
 
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-  font-size: 14px;
-  color: var(--muted);
-}
+    .logo {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: .3px;
+    }
 
-.nav-links a:hover { color: var(--gold); }
+    .nav a:last-child {
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 0;
-  border-radius: 9px;
-  background: var(--gold);
-  color: #172235;
-  padding: 14px 23px;
-  font-weight: 800;
-  font-size: 15px;
-  cursor: pointer;
-  transition: .2s;
-}
+    .hero {
+      padding: 75px 0 65px;
+    }
 
-.btn:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.06);
-}
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 55px;
+    }
 
-.btn-outline {
-  background: transparent;
-  color: white;
-  border: 1px solid rgba(255,255,255,.45);
-}
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
 
-.hero {
-  min-height: 570px;
-  display: flex;
-  align-items: center;
-  position: relative;
-  background:
-    linear-gradient(90deg, rgba(10,19,33,.98) 0%,
-    rgba(10,19,33,.88) 42%,
-    rgba(10,19,33,.20) 100%),
-    url("images/hero.png") center 45% / cover no-repeat;
-}
+    h1 {
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.12;
+      letter-spacing: -1.5px;
+      margin-bottom: 25px;
+    }
 
-.hero-content {
-  max-width: 650px;
-  padding: 85px 0;
-}
+    h1 span {
+      color: var(--gold);
+    }
 
-.eyebrow {
-  color: var(--gold);
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
+    .hero-description {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 570px;
+      margin-bottom: 30px;
+    }
 
-h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(45px, 7vw, 76px);
-  line-height: 1.05;
-  margin: 20px 0;
-  letter-spacing: -2px;
-}
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--gold);
+      color: #182131;
+      font-weight: 800;
+      padding: 14px 25px;
+      border-radius: 9px;
+      transition: .2s;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+    }
 
-h1 span { color: var(--gold); }
+    .button:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
 
-.hero-text {
-  max-width: 540px;
-  font-size: 19px;
-  color: #e0e5ec;
-  margin-bottom: 30px;
-}
+    .hero-image {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 70px rgba(0,0,0,.35);
+    }
 
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
+    .section {
+      padding: 75px 0;
+    }
 
-.section {
-  padding: 75px 0;
-  border-bottom: 1px solid var(--line);
-}
+    .section-title {
+      font-size: clamp(28px, 4vw, 39px);
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
 
-.section-light {
-  background: var(--cream);
-  color: var(--navy);
-}
+    .section-description {
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 35px;
+    }
 
-.section-light p { color: #4d5967; }
+    .story {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
 
-.section h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(30px, 4vw, 43px);
-  line-height: 1.15;
-  margin: 0 0 22px;
-}
+    .story-content {
+      max-width: 850px;
+    }
 
-.section-intro {
-  max-width: 720px;
-  color: var(--muted);
-  margin-bottom: 30px;
-}
+    .story-content p {
+      color: #c5ceda;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
 
-.goal-card {
-  background: linear-gradient(135deg, #1b304e, #111d31);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 32px;
-  display: grid;
-  grid-template-columns: 250px 1fr;
-  gap: 30px;
-  align-items: center;
-  margin-top: -45px;
-  position: relative;
-  z-index: 1;
-  box-shadow: 0 18px 45px rgba(0,0,0,.22);
-}
+    .story-content strong {
+      color: var(--gold-light);
+    }
 
-.goal-label {
-  color: var(--muted);
-  font-size: 15px;
-}
+    .goal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
+      max-width: 760px;
+    }
 
-.goal-amount {
-  color: var(--gold);
-  font-size: clamp(43px, 6vw, 62px);
-  font-weight: 900;
-  line-height: 1.2;
-}
+    .goal-label {
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-.progress-track {
-  width: 100%;
-  height: 13px;
-  background: #35465e;
-  border-radius: 20px;
-  overflow: hidden;
-  margin: 15px 0 10px;
-}
+    .goal-amount {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--gold);
+      margin: 5px 0 15px;
+    }
 
-.progress-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, #e9ac4b, #ffe19b);
-  border-radius: 20px;
-  transition: width .5s;
-}
+    .progress-track {
+      width: 100%;
+      height: 11px;
+      background: #29364a;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 18px 0;
+    }
 
-.muted { color: var(--muted); }
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #c9984c, #f5d69d);
+      border-radius: 20px;
+      transition: width .5s ease;
+    }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-}
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-.grid-three {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
+    .donation {
+      background:
+        radial-gradient(circle at top right, rgba(232,189,114,.09), transparent 35%),
+        var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 35px;
+      max-width: 760px;
+    }
 
-.card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 27px;
-}
+    .donation h3 {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
 
-.light-card {
-  background: white;
-  border: 1px solid #e7e3dc;
-  border-radius: 16px;
-  padding: 25px;
-}
+    .donation p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
 
-.card h3, .light-card h3 {
-  margin-top: 0;
-  font-size: 20px;
-}
+    .wallet-label {
+      display: block;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
 
-.card p { color: var(--muted); }
+    .wallet-box {
+      background: #0a111e;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
 
-.story-image {
-  width: 100%;
-  height: 100%;
-  min-height: 330px;
-  object-fit: cover;
-  border-radius: 16px;
-}
+    .wallet-address {
+      overflow-wrap: anywhere;
+      color: #fff;
+      font-family: monospace;
+      font-size: 14px;
+      flex: 1;
+    }
 
-.icon {
-  font-size: 29px;
-  margin-bottom: 10px;
-}
+    .copy-button {
+      background: var(--gold);
+      color: #172235;
+      border: none;
+      border-radius: 7px;
+      padding: 11px 15px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
 
-.donate-panel {
-  background: linear-gradient(135deg, #1b304e, #111d31);
-  border: 1px solid rgba(242,195,109,.45);
-  border-radius: 17px;
-  padding: 30px;
-}
+    .copy-button:hover {
+      background: var(--gold-light);
+    }
 
-.wallet-label {
-  color: var(--gold);
-  font-weight: bold;
-  margin-top: 22px;
-}
+    .copy-status {
+      min-height: 24px;
+      color: var(--green);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
 
-.wallet-address {
-  background: #0c1728;
-  padding: 16px;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  word-break: break-all;
-  font-family: monospace;
-  margin: 10px 0 15px;
-  color: var(--gold);
-}
+    .warning {
+      border-left: 3px solid var(--gold);
+      padding: 13px 16px;
+      background: rgba(232,189,114,.07);
+      color: #d6dce5;
+      font-size: 13px;
+      border-radius: 0 8px 8px 0;
+    }
 
-.notice {
-  background: rgba(242,195,109,.09);
-  border-left: 3px solid var(--gold);
-  border-radius: 5px;
-  padding: 15px;
-  margin-top: 22px;
-  color: #d7dfeb;
-  font-size: 14px;
-}
+    .transparency-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+    }
 
-.steps {
-  padding-left: 22px;
-  color: var(--muted);
-}
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 23px;
+    }
 
-.steps li { margin: 13px 0; }
+    .stat-card span {
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-.report-number {
-  color: var(--gold);
-  font-size: 32px;
-  font-weight: 800;
-}
+    .stat-card strong {
+      display: block;
+      font-size: 27px;
+      color: var(--gold);
+      margin-top: 8px;
+    }
 
-.report-label {
-  color: var(--muted);
-  font-size: 14px;
-}
+    .transparency-note {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 20px;
+      max-width: 760px;
+    }
 
-.report-box {
-  background: #243750;
-  border-radius: 12px;
-  padding: 20px;
-}
+    .privacy {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
 
-.report-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
-}
+    .privacy p {
+      color: var(--muted);
+      max-width: 800px;
+    }
 
-.report-table td {
-  padding: 14px 8px;
-  border-bottom: 1px solid var(--line);
-  text-align: left;
-}
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
 
-.report-table td:last-child {
-  text-align: right;
-  color: var(--gold);
-  font-weight: bold;
-}
+    @media (max-width: 800px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
 
-.footer {
-  text-align: center;
-  padding: 45px 0;
-  color: var(--muted);
-  font-size: 14px;
-}
+      .hero {
+        padding-top: 50px;
+      }
 
-.footer strong { color: var(--gold); }
+      .hero-image {
+        height: 320px;
+      }
 
-#copy-status {
-  min-height: 24px;
-  color: var(--gold);
-  font-size: 14px;
-}
+      .transparency-grid {
+        grid-template-columns: 1fr;
+      }
+    }
 
-@media(max-width: 760px) {
-  .nav-links { display: none; }
-  .hero { min-height: 570px; background-position: 58% center; }
-  .hero-content { padding: 65px 0; }
-  .goal-card { grid-template-columns: 1fr; margin-top: -25px; }
-  .grid, .grid-three { grid-template-columns: 1fr; }
-  .section { padding: 55px 0; }
-  .card, .donate-panel { padding: 22px; }
-  .story-image { min-height: 240px; }
-}
-</style>
+    @media (max-width: 500px) {
+      .wallet-box {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .copy-button {
+        width: 100%;
+      }
+
+      .donation {
+        padding: 22px;
+      }
+
+      .goal-card {
+        padding: 22px;
+      }
+
+      .progress-info {
+        flex-direction: column;
+        gap: 3px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
   <div class="container nav">
-    <a class="logo" href="#">♡ Every Half Dollar Matters</a>
-
-    <nav class="nav-links">
-      <a href="#story">Our Story</a>
-      <a href="#donate">How to Help</a>
-      <a href="#report">Transparency</a>
-    </nav>
-
-    <a class="btn" href="#donate">Donate Now</a>
+    <div class="logo">Every Half Dollar Matters</div>
+    <a href="#donate">Make a contribution ↓</a>
   </div>
 </header>
 
 <main>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow">Community fundraiser · Ukraine</div>
+  <section class="hero">
+    <div class="container hero-grid">
 
-      <h1>Every Half Dollar <span>Matters.</span></h1>
+      <div>
+        <div class="eyebrow">A personal fundraiser · Ukraine</div>
 
-      <p class="hero-text">
-        Small contributions. Real human support.
-        We are a young couple in Ukraine facing the hardships
-        of war, power outages, lack of heating and a serious
-        medical concern. We are asking for your help.
-      </p>
+        <h1>
+          Every small contribution
+          <span>matters.</span>
+        </h1>
 
-      <div class="hero-buttons">
-        <a class="btn" href="#donate">♡ Support Our Fundraiser</a>
-        <a class="btn btn-outline" href="#story">Read Our Story</a>
+        <p class="hero-description">
+          We are asking for support during an extremely difficult period
+          in Ukraine. Every contribution can help us cover essential needs
+          and necessary medical care.
+        </p>
+
+        <a href="#donate" class="button">Support our family</a>
       </div>
-    </div>
-  </div>
-</section>
 
-<div class="container">
-  <section class="goal-card">
-    <div>
-      <div class="goal-label">Our initial fundraising goal</div>
-      <div class="goal-amount">$15,000</div>
-      <div class="muted">Medical expenses and essential living needs</div>
-    </div>
-
-    <div>
-      <strong id="progress-text">Verified donations: $0 of $15,000</strong>
-      <div class="progress-track">
-        <div class="progress-fill" id="progress-fill"></div>
+      <div>
+        <img
+          class="hero-image"
+          src="images/hero.png"
+          alt="A couple sitting together near a window during a cold winter evening"
+          onerror="this.style.display='none'"
+        >
       </div>
-      <div class="muted" id="progress-percent">0% of our goal</div>
+
     </div>
   </section>
-</div>
 
-<section class="section" id="story">
-  <div class="container grid">
-    <div>
+  <section class="story section">
+    <div class="container story-content">
+
       <div class="eyebrow">Our story</div>
-      <h2>We are trying to get through a difficult time.</h2>
+
+      <h2 class="section-title">
+        Behind every contribution, there is a real need.
+      </h2>
 
       <p>
-        We are a young couple living in Ukraine. Our country
-        is going through a full-scale war, and everyday life
-        has become uncertain and difficult.
+        We are a family living in <strong>Ukraine</strong>, where the war
+        continues to affect everyday life. Power outages, interruptions
+        in heating and the uncertainty of each day make even ordinary
+        things increasingly difficult.
       </p>
 
       <p>
-        Many people face interruptions to electricity and
-        heating. Cold weather, power outages and the uncertainty
-        of war make even ordinary daily tasks harder.
+        Alongside these challenges, we are facing a difficult medical
+        situation. One of us is undergoing medical consultations and
+        further examinations to understand a possible serious
+        gynecological condition. We do not yet have a confirmed diagnosis,
+        and the necessary medical process takes time and money.
       </p>
 
       <p>
-        Alongside these challenges, one of us is undergoing
-        medical consultations because of a possible serious
-        gynecological condition. There is no confirmed cancer
-        diagnosis. Further examinations are needed to understand
-        the situation.
+        We are trying to manage these circumstances while continuing
+        to work and take care of our everyday responsibilities.
+        However, the combination of medical expenses and basic living
+        costs has become increasingly difficult to handle.
       </p>
 
       <p>
-        We are doing our best to keep working and cover our
-        everyday needs, but the combination of medical concerns,
-        financial pressure and the conditions of wartime life
-        has become difficult to manage alone.
+        We created this fundraiser to ask for help with
+        <strong>medical consultations, diagnostic examinations,
+        necessary medical expenses and essential living needs.</strong>
       </p>
 
       <p>
-        We are asking for help with medical consultations,
-        diagnostic tests, necessary medical expenses and
-        essential living needs.
+        We understand that everyone has their own difficulties.
+        There is no obligation to contribute. Even sharing this page
+        with someone who may be willing to help would mean a lot to us.
       </p>
 
       <p>
-        We do not expect anyone to solve all our problems.
-        We simply hope that many small acts of kindness can
-        help us get through this period.
+        We prefer to keep our public identities private, but we want
+        to be transparent about the purpose of this fundraiser and
+        how the collected funds are reported.
       </p>
+
+      <p>
+        Thank you for taking the time to read our story.
+      </p>
+
     </div>
+  </section>
 
-    <div>
-      <img class="story-image"
-        src="images/hero.png"
-        alt="A couple sitting together beside a window on a cold winter evening">
+  <section class="section">
+    <div class="container">
+
+      <div class="eyebrow">Our goal</div>
+
+      <h2 class="section-title">Help us reach $15,000</h2>
+
+      <p class="section-description">
+        The fundraising goal is intended to support medical consultations,
+        diagnostics, necessary medical expenses and essential living needs.
+      </p>
+
+      <div class="goal-card">
+
+        <div class="goal-label">Fundraising target</div>
+        <div class="goal-amount">$15,000</div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="progress-info">
+          <span id="raisedLabel">$0 raised</span>
+          <span id="progressPercent">0% of goal</span>
+        </div>
+
+      </div>
+
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section">
-  <div class="container">
-    <div class="eyebrow">Why your help matters</div>
-    <h2>What your support can help with</h2>
+  <section class="section" id="donate">
+    <div class="container">
 
-    <p class="section-intro">
-      Donations will be used for the purposes described below.
-      We will publish updates as expenses are confirmed and paid.
-    </p>
+      <div class="eyebrow">Make a contribution</div>
 
-    <div class="grid-three">
-      <div class="card">
-        <div class="icon">♡</div>
-        <h3>Medical consultations</h3>
+      <h2 class="section-title">Your support makes a difference.</h2>
+
+      <div class="donation">
+
+        <h3>Cryptocurrency donations</h3>
+
         <p>
-          Doctor appointments, medical advice and the examinations
-          needed to understand the health situation.
+          Cryptocurrency donations are intended to be received
+          in USDT through the TRON (TRC20) network.
         </p>
+
+        <label class="wallet-label">
+          USDT TRC20 wallet address
+        </label>
+
+        <div class="wallet-box">
+
+          <div
+            class="wallet-address"
+            id="walletAddress"
+          >Loading wallet address...</div>
+
+          <button
+            class="copy-button"
+            id="copyButton"
+            type="button"
+          >
+            Copy wallet address
+          </button>
+
+        </div>
+
+        <div class="copy-status" id="copyStatus" aria-live="polite"></div>
+
+        <div class="warning">
+          <strong>Important:</strong>
+          Only send USDT using the TRON (TRC20) network.
+          Do not send funds using ERC20, BEP20 or another network.
+          Transactions on the blockchain are generally irreversible.
+          Always verify the address before confirming.
+          Your wallet or exchange may charge a network fee.
+          The sender should check the fee before transferring.
+        </div>
+
       </div>
 
-      <div class="card">
-        <div class="icon">✚</div>
-        <h3>Diagnostics and care</h3>
-        <p>
-          Necessary diagnostic tests and medical expenses
-          recommended by healthcare professionals.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="icon">⌂</div>
-        <h3>Essential living needs</h3>
-        <p>
-          Basic household necessities during a difficult period
-          affected by war, electricity interruptions and heating
-          problems.
-        </p>
-      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section" id="donate">
-  <div class="container grid">
-    <div>
-      <div class="eyebrow">How to help</div>
-      <h2>Even a small contribution matters.</h2>
+  <section class="section">
+    <div class="container">
 
-      <p class="section-intro">
-        If you are able to help, you can support this fundraiser
-        with USDT on the TRON network (TRC20).
+      <div class="eyebrow">Transparency</div>
+
+      <h2 class="section-title">Every contribution matters. Every expense counts.</h2>
+
+      <p class="section-description">
+        We intend to keep a public record of the funds received
+        and expenses paid from this fundraiser.
       </p>
 
-      <ol class="steps">
-        <li>Open your cryptocurrency wallet or exchange.</li>
-        <li>Select USDT.</li>
-        <li>Choose the TRON (TRC20) network.</li>
-        <li>Copy the receiving address shown here.</li>
-        <li>Verify the address and network before sending.</li>
-        <li>Confirm the transaction in your wallet.</li>
-      </ol>
+      <div class="transparency-grid">
 
-      <p class="muted">
-        If you cannot donate, sharing this page with someone
-        who may be able to help is also appreciated.
+        <div class="stat-card">
+          <span>Verified donations received</span>
+          <strong id="raisedStat">$0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Reported expenses</span>
+          <strong id="expensesStat">$0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Remaining funds</span>
+          <strong id="balanceStat">$0</strong>
+        </div>
+
+      </div>
+
+      <p class="transparency-note">
+        The figures above are updated manually after checking
+        incoming transactions and recording expenses. They are not
+        automatically verified by this website. Supporting documents
+        may be shared with personal information appropriately redacted.
       </p>
-    </div>
 
-    <div class="donate-panel">
-      <h2>Make a contribution</h2>
-      <p class="muted">
-        Cryptocurrency donations are intended to be received
-        in USDT through TRON (TRC20).
+    </div>
+  </section>
+
+  <section class="privacy section">
+    <div class="container">
+
+      <div class="eyebrow">Privacy</div>
+
+      <h2 class="section-title">A private family, a public purpose.</h2>
+
+      <p>
+        We have chosen not to publish our personal identities on this page.
+        Our intention is to protect our privacy while explaining the
+        purpose of the fundraiser and reporting the use of contributions.
+        Please remember that public blockchain transactions can be
+        viewed and traced, and website hosting providers may process
+        technical information.
       </p>
 
-      <div class="wallet-label">USDT TRC20 wallet address</div>
-
-      <div class="wallet-address" id="wallet-address">
-        WALLET_ADDRESS_NOT_ADDED
-      </div>
-
-      <button class="btn" id="copy-button" onclick="copyWallet()">
-        Copy wallet address
-      </button>
-
-      <div id="copy-status" aria-live="polite"></div>
-
-      <div class="notice">
-        <strong>Important:</strong> Only send USDT using the
-        TRON (TRC20) network. Do not send funds using ERC20,
-        BEP20 or another network. Transactions on the blockchain
-        are generally irreversible. Always verify the address
-        before confirming.
-      </div>
-
-      <p class="muted">
-        Your wallet or exchange may charge a network fee.
-        The sender should check the fee before transferring.
-      </p>
     </div>
-  </div>
-</section>
-
-<section class="section" id="report">
-  <div class="container">
-    <div class="eyebrow">Financial transparency</div>
-    <h2>Every contribution deserves accountability.</h2>
-
-    <p class="section-intro">
-      We will record verified donations and expenses here.
-      Figures will be updated manually after checking transactions
-      and supporting records. No unverified amounts will be
-      presented as received or spent.
-    </p>
-
-    <div class="grid-three">
-      <div class="report-box">
-        <div class="report-number" id="raised">$0</div>
-        <div class="report-label">Verified donations</div>
-      </div>
-
-      <div class="report-box">
-        <div class="report-number" id="spent">$0</div>
-        <div class="report-label">Recorded expenses</div>
-      </div>
-
-      <div class="report-box">
-        <div class="report-number" id="balance">$0</div>
-        <div class="report-label">Remaining balance</div>
-      </div>
-    </div>
-
-    <table class="report-table">
-      <tbody>
-        <tr>
-          <td>Fundraising goal</td>
-          <td>$15,000</td>
-        </tr>
-        <tr>
-          <td>Verified donations</td>
-          <td id="table-raised">$0</td>
-        </tr>
-        <tr>
-          <td>Recorded expenses</td>
-          <td id="table-spent">$0</td>
-        </tr>
-        <tr>
-          <td>Remaining balance</td>
-          <td id="table-balance">$0</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="notice">
-      Initial report: no donations or expenses have been
-      recorded in this report yet. This does not independently
-      verify the absence of transfers to the wallet. Updates
-      will be made after reconciliation.
-    </div>
-
-    <p class="muted">
-      Last report update: Not yet updated.
-    </p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container" style="text-align:center;max-width:760px">
-    <div class="eyebrow">Thank you</div>
-    <h2>Kindness can make a difference.</h2>
-
-    <p class="section-intro" style="margin-left:auto;margin-right:auto">
-      Whether you donate, share our story or simply take
-      the time to read it, thank you. Every bit of support
-      means a lot to us.
-    </p>
-
-    <a class="btn" href="#donate">Support Our Fundraiser</a>
-  </div>
-</section>
+  </section>
 
 </main>
 
-<footer class="footer">
+<footer>
   <div class="container">
-    <strong>EVERY HALF DOLLAR MATTERS</strong>
-    <p>Independent community fundraiser · Ukraine</p>
-    <p>
-      Donations are voluntary. Please review the purpose
-      of this fundraiser and verify the wallet network
-      before making a transfer.
-    </p>
-    <p>Thank you for your kindness.</p>
+    Every Half Dollar Matters · Ukraine · Thank you for your support.
   </div>
 </footer>
 
 <script>
-  // IMPORTANT:
-  // Replace the placeholder only after verifying your
-  // public USDT TRC20 receiving address.
-  const WALLET_ADDRESS = "TE3G3U7p6EZ8xSFWpGtmQXMjeuqs1ojDiY";
+  /*
+   * IMPORTANT:
+   * Replace the value below with your actual public TRON wallet address.
+   * Never put your recovery phrase or private key here.
+   */
 
-  // Update these values only after verifying actual transactions.
-  // Amounts are displayed in USD-equivalent for reporting.
+  const WALLET_ADDRESS = "WALLET_ADDRESS_NOT_ADDED";
+
+  // Fundraising information
   const FUNDRAISING_GOAL = 15000;
+
+  // Update these figures manually after verification.
   const VERIFIED_RAISED = 0;
   const VERIFIED_EXPENSES = 0;
 
-  function money(value) {
-    return "$" + Number(value).toLocaleString("en-US", {
-      maximumFractionDigits: 2
-    });
+  // Display the same wallet address that the copy button uses.
+  const walletElement = document.getElementById("walletAddress");
+  const copyButton = document.getElementById("copyButton");
+  const copyStatus = document.getElementById("copyStatus");
+
+  const walletIsConfigured =
+    WALLET_ADDRESS !== "WALLET_ADDRESS_NOT_ADDED" &&
+    WALLET_ADDRESS.trim().length > 0;
+
+  if (walletIsConfigured) {
+    walletElement.textContent = WALLET_ADDRESS;
+  } else {
+    walletElement.textContent = "Wallet address not configured";
+    copyButton.disabled = true;
+    copyButton.textContent = "Address unavailable";
+    copyButton.style.opacity = "0.5";
+    copyStatus.textContent = "The wallet address has not been configured yet.";
   }
 
-  function updateReport() {
-    const remaining = VERIFIED_RAISED - VERIFIED_EXPENSES;
-    const percent = Math.min(
-      100,
-      Math.max(0, VERIFIED_RAISED / FUNDRAISING_GOAL * 100)
-    );
-
-    document.getElementById("raised").textContent =
-      money(VERIFIED_RAISED);
-    document.getElementById("spent").textContent =
-      money(VERIFIED_EXPENSES);
-    document.getElementById("balance").textContent =
-      money(remaining);
-
-    document.getElementById("table-raised").textContent =
-      money(VERIFIED_RAISED);
-    document.getElementById("table-spent").textContent =
-      money(VERIFIED_EXPENSES);
-    document.getElementById("table-balance").textContent =
-      money(remaining);
-
-    document.getElementById("progress-text").textContent =
-      "Verified donations: " + money(VERIFIED_RAISED) +
-      " of " + money(FUNDRAISING_GOAL);
-
-    document.getElementById("progress-percent").textContent =
-      percent.toFixed(1) + "% of our goal";
-
-    document.getElementById("progress-fill").style.width =
-      percent + "%";
-  }
-
+  // Copy the exact same address displayed on the page.
   async function copyWallet() {
-    const status = document.getElementById("copy-status");
-
-    if (WALLET_ADDRESS === "WALLET_ADDRESS_NOT_ADDED") {
-      status.textContent =
-        "The donation address has not been configured yet.";
+    if (!walletIsConfigured) {
+      copyStatus.textContent = "Wallet address is not configured.";
       return;
     }
 
     try {
       await navigator.clipboard.writeText(WALLET_ADDRESS);
-      status.textContent = "Wallet address copied successfully.";
+      copyStatus.textContent = "Wallet address copied successfully.";
     } catch (error) {
-      status.textContent =
-        "Copy unavailable. Please copy the address manually.";
+      // Fallback for browsers where Clipboard API is unavailable.
+      const temporaryInput = document.createElement("textarea");
+      temporaryInput.value = WALLET_ADDRESS;
+      temporaryInput.style.position = "fixed";
+      temporaryInput.style.opacity = "0";
+
+      document.body.appendChild(temporaryInput);
+      temporaryInput.select();
+
+      const copied = document.execCommand("copy");
+      temporaryInput.remove();
+
+      copyStatus.textContent = copied
+        ? "Wallet address copied successfully."
+        : "Copy failed. Please copy the address manually.";
     }
   }
 
-  updateReport();
+  copyButton.addEventListener("click", copyWallet);
+
+  // Update fundraising progress.
+  const safeRaised = Math.max(0, VERIFIED_RAISED);
+  const safeExpenses = Math.max(0, VERIFIED_EXPENSES);
+  const balance = safeRaised - safeExpenses;
+
+  const percentage = Math.min(
+    100,
+    (safeRaised / FUNDRAISING_GOAL) * 100
+  );
+
+  document.getElementById("progressFill").style.width =
+    percentage + "%";
+
+  document.getElementById("raisedLabel").textContent =
+    "$" + safeRaised.toLocaleString("en-US") + " raised";
+
+  document.getElementById("progressPercent").textContent =
+    percentage.toFixed(1) + "% of goal";
+
+  document.getElementById("raisedStat").textContent =
+    "$" + safeRaised.toLocaleString("en-US");
+
+  document.getElementById("expensesStat").textContent =
+    "$" + safeExpenses.toLocaleString("en-US");
+
+  document.getElementById("balanceStat").textContent =
+    "$" + balance.toLocaleString("en-US");
 </script>
 
 </body>
