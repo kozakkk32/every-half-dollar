@@ -4,12 +4,424 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Every Half Dollar Matters. A community fundraiser for medical expenses and essential living needs.">
+  <meta name="theme-color" content="#101a24">
   <title>Every Half Dollar Matters</title>
+
+  <style>
+    :root {
+      --bg: #101a24;
+      --panel: #192633;
+      --panel-light: #223342;
+      --text: #f5f2e9;
+      --muted: #b5c0c7;
+      --accent: #e8bd76;
+      --line: rgba(255,255,255,.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 23px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 85px 0 65px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin: 20px auto;
+      font-size: clamp(40px, 7vw, 76px);
+      line-height: 1.06;
+      letter-spacing: -2px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 19px;
+      max-width: 650px;
+      margin: 20px auto 32px;
+    }
+
+    .button {
+      display: inline-block;
+      border: 0;
+      border-radius: 8px;
+      padding: 15px 25px;
+      background: var(--accent);
+      color: #17212a;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .button:hover { opacity: .9; }
+
+    .section {
+      padding: 55px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section h2 {
+      font-size: 30px;
+      margin: 0 0 20px;
+    }
+
+    .section p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--panel);
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .goal-number {
+      font-size: clamp(45px, 8vw, 65px);
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .muted { color: var(--muted); }
+
+    .progress {
+      height: 10px;
+      background: var(--panel-light);
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 22px 0 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+    }
+
+    .wallet {
+      background: #101a24;
+      border: 1px solid var(--line);
+      padding: 15px;
+      border-radius: 9px;
+      overflow-wrap: anywhere;
+      margin: 18px 0;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .steps {
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    .steps li { margin: 12px 0; }
+
+    .report-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .report-row strong { color: var(--accent); }
+
+    .notice {
+      background: var(--panel-light);
+      border-left: 3px solid var(--accent);
+      padding: 17px;
+      border-radius: 5px;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    footer {
+      padding: 35px 0;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 60px 0 45px; }
+      .card { padding: 22px; }
+      .section { padding: 40px 0; }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Every Half Dollar Matters</h1>
-  <p>Small contributions. Real human support.</p>
-  <h2>Our first goal: $10,000</h2>
-  <p>We are preparing this page to share our story and document the use of donations.</p>
+
+<header>
+  <div class="container">
+    <div class="brand">EVERY HALF DOLLAR MATTERS</div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">A small act of kindness matters</div>
+
+      <h1>Every Half Dollar Matters.</h1>
+
+      <p class="subtitle">
+        Small contributions. Real human support.
+        Help a young couple get through a difficult period.
+      </p>
+
+      <a class="button" href="#donate">Help us today</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid">
+
+      <div class="card">
+        <div class="muted">Our initial fundraising goal</div>
+        <div class="goal-number">$15,000</div>
+        <div class="progress">
+          <div class="progress-fill" id="progress"></div>
+        </div>
+        <div class="muted" id="progress-label">
+          $0 raised of $15,000
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Why we are asking for help</h2>
+        <p>
+          Sometimes life becomes difficult in ways that are hard
+          to explain. We are a young couple living in Kyiv, Ukraine,
+          trying to stay strong through a challenging time.
+        </p>
+        <p>
+          Even a small contribution can help us move forward.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Our story</h2>
+
+      <p>
+        We are a young couple facing financial pressure while
+        trying to take care of our family and our future.
+      </p>
+
+      <p>
+        One of us is currently undergoing medical consultations
+        because of a possible serious gynecological condition.
+        There is no confirmed cancer diagnosis. We are waiting
+        for further medical assessments and information.
+      </p>
+
+      <p>
+        At the same time, everyday expenses continue.
+        Long working days and financial difficulties have made
+        this period especially challenging.
+      </p>
+
+      <p>
+        We are asking for support to help cover medical
+        consultations, diagnostics, necessary medical expenses
+        and essential living needs.
+      </p>
+
+      <p>
+        We understand that everyone has their own struggles.
+        If you cannot donate, simply sharing this page would
+        already mean a lot to us.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="donate">
+    <div class="container">
+      <div class="card">
+        <h2>Support our fundraiser</h2>
+
+        <p>
+          Donations are intended to be received in USDT
+          through the TRON network (TRC20).
+        </p>
+
+        <div class="muted">USDT TRC20 receiving address</div>
+
+        <div class="wallet" id="wallet">
+          WALLET_ADDRESS_NOT_ADDED
+        </div>
+
+        <button class="button" id="copy-button" onclick="copyAddress()">
+          Copy wallet address
+        </button>
+
+        <p id="copy-status" aria-live="polite"></p>
+
+        <div class="notice">
+          Important: Only send USDT using the TRON (TRC20)
+          network. Sending through another network may result
+          in permanent loss of funds. Always verify the address
+          before confirming a transaction.
+        </div>
+
+        <h3>How to donate</h3>
+
+        <ol class="steps">
+          <li>Open your crypto wallet or exchange.</li>
+          <li>Select USDT.</li>
+          <li>Select the TRON (TRC20) network.</li>
+          <li>Copy the receiving address shown above.</li>
+          <li>Check the network and address carefully.</li>
+          <li>Confirm the transfer.</li>
+        </ol>
+
+        <p class="muted">
+          Please check any network fees charged by your wallet
+          or exchange before sending.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Financial transparency</h2>
+
+      <p>
+        We want every supporter to understand how the donations
+        are used. We will update this section when contributions
+        and expenses are verified.
+      </p>
+
+      <div class="card">
+        <div class="report-row">
+          <span>Fundraising target</span>
+          <strong>$15,000</strong>
+        </div>
+
+        <div class="report-row">
+          <span>Donations recorded</span>
+          <strong id="raised">$0</strong>
+        </div>
+
+        <div class="report-row">
+          <span>Expenses recorded</span>
+          <strong>$0</strong>
+        </div>
+
+        <div class="report-row">
+          <span>Remaining balance</span>
+          <strong id="balance">$0</strong>
+        </div>
+
+        <p class="muted">
+          Initial report. No donations or expenses have been
+          recorded in this public report yet.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Thank you</h2>
+
+      <p>
+        Whether you donate, share our story or simply take
+        a moment to read it, thank you for being here.
+      </p>
+
+      <p>
+        Even half a dollar can be a small sign of hope.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    EVERY HALF DOLLAR MATTERS<br><br>
+    An independent community fundraiser.<br>
+    Please verify all donation details before sending funds.
+  </div>
+</footer>
+
+<script>
+  // Replace this placeholder with your verified public
+  // USDT TRC20 receiving address before publishing donations.
+  const WALLET_ADDRESS = "WALLET_ADDRESS_NOT_ADDED";
+
+  async function copyAddress() {
+    const status = document.getElementById("copy-status");
+
+    if (WALLET_ADDRESS === "WALLET_ADDRESS_NOT_ADDED") {
+      status.textContent = "Donation address has not been configured yet.";
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(WALLET_ADDRESS);
+      status.textContent = "Wallet address copied.";
+    } catch (error) {
+      status.textContent = "Copy failed. Please copy the address manually.";
+    }
+  }
+</script>
+
 </body>
 </html>
